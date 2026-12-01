@@ -114,6 +114,18 @@
   h1 { font-size: clamp(2.4rem, 6vw, 4.2rem); font-weight: 900; line-height: 1.1; max-width: 800px; letter-spacing: -1.5px; margin-bottom: 22px; }
   h1 em { font-style: normal; background: linear-gradient(135deg, #60a5fa, #a78bfa); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
   .subtitle { font-size: 1.15rem; color: #94a3b8; max-width: 560px; line-height: 1.7; margin-bottom: 48px; }
+  .subtitle a {
+    color: inherit;
+    font-weight: 600;
+    text-decoration: underline;
+    text-decoration-color: var(--accent);
+    text-underline-offset: 4px;
+    transition: color 0.2s ease;
+}
+
+.subtitle a:hover {
+    color: var(--accent);
+}
 
   /* VSL PLAYER */
 .vsl-wrapper { 
@@ -312,7 +324,13 @@
 <section class="hero">
   <div class="badge">🚀 Référencement Google Maps pour artisans</div>
   <h1>Plus de visibilité sur Google Maps.<br><em>Avoir plus de Clients.</em> Naturellement.</h1>
-  <p class="subtitle">Plombiers, électriciens, chauffagistes et serruriers, on renforce votre visibilité locale et optimise votre fiche Google Business Profile pour avoir plus d'appels.</p>
+  <p class="subtitle">
+  <a href="plombiers.html">Plombiers</a>,
+  <a href="electriciens.html">électriciens</a>,
+  <a href="chauffagistes.html">chauffagistes</a> et
+  <a href="serruriers.html">serruriers</a> :
+  on renforce votre visibilité locale et optimise votre fiche Google Business Profile pour avoir plus d'appels.
+  </p>
 
   <!-- VSL PLAYER -->
  <div class="vsl-wrapper">
